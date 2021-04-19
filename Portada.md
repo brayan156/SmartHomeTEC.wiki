@@ -5,7 +5,7 @@
 
 **Bases de Datos.**
 
-**Tarea 1.**
+**Smart Home TEC**
 
 **Semestre I 2021**
 

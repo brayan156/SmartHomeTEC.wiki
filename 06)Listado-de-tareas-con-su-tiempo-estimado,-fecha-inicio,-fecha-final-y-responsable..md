@@ -16,12 +16,12 @@
 |Brayan|Definir las relaciones en SQL|2h|
 |Brayan|Escribir un script de populación|2.5h|
 |Brayan|Escribir funciones para el API|6h|
-|Juan|Montar esqueleto de la tienda en línea Web|2h|
-|Juan|Montar esqueleto del dashboard Web|2h|
+|Juan|Montar esqueleto de la tienda en línea Web|3h|
+|Juan|Montar esqueleto del dashboard Web|6h|
 |Juan|Montar esqueleto de gestion de perfil Web|2h|
-|Juan|Montar esqueleto de gestion tienda Web|2h|
-|Juan|Montar esqueleto de gestion dispositivos, Web|2h|
-|Juan|Montar esqueleto de reportes, Web|2h|
+|Juan|Montar esqueleto de gestion tienda Web|4h|
+|Juan|Montar esqueleto de gestion dispositivos, Web|3h|
+|Juan|Montar esqueleto de reportes, Web|5h|
 |Juan|Detalles de diseño Web|6h|
 |Tomás|Montar esqueleto de gestión estructural de SmartHome|2h|
 |Tomás|Montar esqueleto de gestión de dispositvos|2h|

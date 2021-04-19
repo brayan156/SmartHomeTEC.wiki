@@ -52,10 +52,10 @@ En un inicio se estima que se realizarán entre 2 y 3 reuniones por semana, las 
 ## Etapa de desarrollo.
 |Miembro|Tarea|Estimado|Fecha inicio| Fecha final
 |--|--|--|--|--|
-|Brayan|Crear las tablas en SQL |2h|||
-|Brayan|Definir las relaciones en SQL|2h|||
-|Brayan|Escribir un script de populación|2.5h|||
-|Brayan|Escribir funciones para el API|6h|||
+|Brayan|Crear las tablas en SQL |4h|21/04/2021|21/04/2021|
+|Brayan|Definir las relaciones en SQL|5h|22/04/2021|22/04/2021|
+|Brayan|Escribir un script de populación|3h|23/04/2021|23/04/2021|
+|Brayan|Escribir funciones para el API|7h|24/04/2021|25/04/2021|
 |Juan|Montar esqueleto de la tienda en línea Web|5h|17/4/2021|18/4/2021|
 |Juan|Montar esqueleto del dashboard Web|8h|19/4/2021|19/4/2021|
 |Juan|Montar esqueleto de gestion de perfil Web|4h|21/4/2021|22/4/2021|

@@ -1,3 +1,3 @@
 ## Repositorio de datos:
- * Se utilizarara
+ * Como grupo decidimos utilizar github como controlador de versiones ya que este es una herramienta la cual nos facilitara 
 ## Frecuencia de confirmación de trabajo:

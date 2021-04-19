@@ -63,10 +63,10 @@ En un inicio se estima que se realizarán entre 2 y 3 reuniones por semana, las 
 |Juan|Montar esqueleto de gestion dispositivos, Web|4h|29/4/2021|29/4/2021|
 |Juan|Montar esqueleto de reportes, Web|5h|30/4/2021|30/4/2021|
 |Juan|Detalles de diseño Web|4h|31/4/2021|31/4/2021|
-|Tomás|Montar esqueleto de gestión estructural de SmartHome|2h|||
-|Tomás|Montar esqueleto de gestión de dispositvos|2h|||
-|Tomás|Montar esqueleto de control de dispositivos|2h|||
-|Tomás|Detalles de diseño Web|6h|||
+|Tomás|Montar esqueleto de gestión estructural de SmartHome|2h|24 de abril|24 de abril|
+|Tomás|Montar esqueleto de gestión de dispositvos|2h|25 de abril|25 de abril|
+|Tomás|Montar esqueleto de control de dispositivos|2h|26 de abril|26 de abril|
+|Tomás|Detalles de diseño Web|6h|29 de abril|30 de abril|
 
 ## Etapa final
 

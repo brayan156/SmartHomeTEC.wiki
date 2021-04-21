@@ -27,7 +27,7 @@
 |-|-|
 |Juan Solís|Manager y desarrollo Web|
 |Brayan León|Desarrollo API y base de datos|
-|TOmás Segura|Desarrollo móvil y diseño|
+|Tomás Segura|Desarrollo móvil y diseño|
 
 ## Manejo de las comunicaciones
 
@@ -51,8 +51,8 @@ En un inicio se estima que se realizarán entre 2 y 3 reuniones por semana, las 
 |Equipo  |Discutir las relaciones necesarias  |2h |13/4/2021|14/4/2021|
 |Brayan| Modelo conceptual| 2h|15/4/2021|15/4/2021
 |Juan|Modelo relacional| 3h|16/4/2021| 16/4/2021
-|Tomás|Diseñar logo|1h||16/4/2021|16/4/2021
-|Tomás |Diagrama de clases|1h||18/4/2021|18/4/2021
+|Tomás|Diseñar logo|1h|16/4/2021|16/4/2021
+|Tomás |Diagrama de clases|1h|18/4/2021|18/4/2021
 
 ## Etapa de desarrollo.
 |Miembro|Tarea|Estimado|Fecha inicio| Fecha final
@@ -77,13 +77,13 @@ En un inicio se estima que se realizarán entre 2 y 3 reuniones por semana, las 
 
 |Miembro|Tarea|Estimado|Fecha inicio| Fecha final
 |--|--|--|--|--|
-Equipo | Conectar API con tienda en línea Web|4h||
-Equipo | Conectar API con dashboard Web|3h||
-Equipo | Conectar API con gestion de perfil Web|4h||
-Equipo | Conectar API con gestion tienda Web|3h||
-Equipo | Conectar API con gestion dispositivos, Web|3h||
-Equipo | Conectar API con reportes, Web|3h||
-Equipo | Conectar API con gestión estructural de SmartHome|4h||
-Equipo | Conectar API con gestión de dispositvos|3h||
-Equipo | Conectar API con control de dispositivos|3h||
-Equipo | Conectar API con diseño Web|3h||
+Equipo | Conectar API con tienda en línea Web|4h|1 de mayo|2 de mayo
+Equipo | Conectar API con dashboard Web|3h|2 de mayo|2 de mayo
+Equipo | Conectar API con gestion de perfil Web|4h|3 de mayo|4 de mayo
+Equipo | Conectar API con gestion tienda Web|3h|4 de mayo|4 de mayo
+Equipo | Conectar API con gestion dispositivos, Web|3h|5 de mayo|5 de mayo
+Equipo | Conectar API con reportes, Web|3h|5 de mayo|5 de mayo
+Equipo | Conectar API con gestión estructural de SmartHome|4h|5 de mayo|5 de mayo
+Equipo | Conectar API con gestión de dispositvos|3h|6 de mayo| 6 de mayo
+Equipo | Conectar API con control de dispositivos|3h|6 de mayo|6 de mayo
+Equipo | Conectar API con diseño Web|3h|6 de mayo|6 de mayo

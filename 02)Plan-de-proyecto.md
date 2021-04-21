@@ -23,6 +23,11 @@
 | Brayan León | Desarrollador de BACKEND | Conexión entre Aplicación WEB y Aplicación Móvil | 
 
 ## Listado de recursos y rol desempeñado
+|Miembro|Rol|
+|-|-|
+|Juan Solís|Manager y desarrollo Web|
+|Brayan León|Desarrollo API y base de datos|
+|TOmás Segura|Desarrollo móvil y diseño|
 
 ## Manejo de las comunicaciones
 

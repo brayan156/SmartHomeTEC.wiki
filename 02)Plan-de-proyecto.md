@@ -112,8 +112,12 @@ Equipo | Conectar API con gestión de dispositvos|3h|6 de mayo| 6 de mayo
 Equipo | Conectar API con control de dispositivos|3h|6 de mayo|6 de mayo
 Equipo | Conectar API con diseño Web|3h|6 de mayo|6 de mayo
 
+![sht_board_2021-04-23_07 11pm](https://user-images.githubusercontent.com/38998436/115942496-d100a800-a467-11eb-82e9-acfed6d799c5.png)
+
 ### Nota 
 Cuando no referimos a que el proyecto este en rojo, verde o amarillo nos referimos a lo siguiente :
-Verde = Adelantado
-Amarillo = Al día
-Rojo = Retrasado.
+ - Verde = Adelantado.
+- Amarillo = Al día.
+- Rojo = Retrasado.
+
+

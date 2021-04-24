@@ -65,8 +65,6 @@ En caso de que algún integrante dese salir del grupo deberá primero completar 
 ### Frecuencia de confirmación de trabajo:
  * El grupo decidió que se hará una confirmación de trabajo cada que se complete una funcionalidad 
 
-## Listado de tareas con su tiempo estimado, fecha inicio, fecha final y responsable.
-
 # Listado de tareas.
 
 ## Etapa de diseño.

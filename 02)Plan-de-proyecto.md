@@ -2,10 +2,10 @@
 
 | Estudiante | Rol| Responsabilidad | 
 |--|--|--|
-| Tomas Segura | Project Manager | Planificación de actividades|  
-| Juan Solis | Project Manager | Seguimiento del proyecto| 
-| Juan Solis | Project Manager | Motivar a los compañeros | 
-| Juan Solis | Project Manager | Planificación de de reuniones|  
+| Brayan León | Project Manager | Planificación de actividades|  
+| Brayan León | Project Manager | Seguimiento del proyecto| 
+| Brayan León | Project Manager | Motivar a los compañeros | 
+| Brayan León| Project Manager | Planificación de de reuniones|  
 | Brayan León | Project Manager | Análisis del trabajo final| 
 | Brayan León | Project Manager | Análisis de riesgos y tomas de decisiones| 
 | Juan Solis | Desarrollador WEB | Desarrollo de la pantalla de Login|

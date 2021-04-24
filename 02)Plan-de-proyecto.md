@@ -31,12 +31,36 @@
 
 ## Manejo de las comunicaciones
 
+### Reuniones Grupales
+
 En un inicio se estima que se realizarán entre 2 y 3 reuniones por semana, las cuales serán coordinadas por el grupo de WhatsApp con una duración de 45 minutos posiblemente (extensibles en caso de que alguno de los compañeros necesite ayuda para cumplir con su plan de actividades). Estas reuniones se realizarán por medio de la aplicación de Discord. En caso de que en 4 días antes del proyecto no se haya completado el plan de actividades se hará una reunión continua por Discord hasta finalizar el proyecto.  
+
+## Manejo de conflictos:
+
+### Diferencia de ideas:
+
+En caso de una diferencia entre las ideas para solucionar un problema dentro del proyecto se realizara un análisis de cada una de las ideas y se tomara una votación democrática para implementar dicha idea en caso de un empate el compañero Brayan León tomara la decisión 
+
+### Expulsión de algún integrante:
+
+En caso de que un compañero no este cumpliendo con sus obligaciones se utilizara una estrategia de avisos en el primer caso en cual el proyecto lo tenga en rojo sin aviso previo a sus compañeros por mas de una semana se le avisara que esta apunto de ser expulsado en caso de que estos se repita a dos semanas será expulsado del proyecto, dejando todo lo que trabajo con el grupo   
+
+
+### Salida de algún integrante del grupo:
+
+En caso de que algún integrante dese salir del grupo deberá primero completar sus tareas individuales, luego de esto el código quedara con el grupo ,después de esto no tendrá ningún problema para salir cuando lo desee    
+
+### Rendimiento:
+
+1. **En caso de que el proyecto este en verde:** En este caso se le recomendara a los compañeros no confiarse y seguir trabajando con el mismo entusiasmo hasta completar el proyecto
+2. **En caso de que el proyecto este en amarillo** En este caso se seguirá trabajando con la misma intensidad puesto que el proyecto va al día y esta programado para ser completado días antes de la entrega 
+3. **En caso de que el proyecto este en rojo**: En este caso se realizarán mas reuniones grupales para ayudar al compañero que este atrasado y asi como grupo volver a poner el proyecto en amarillo como mínimo 
+
 
 ## Repositorio de datos, frecuencia de confirmación de trabajo unificaciones de ramas.
 
 ### Repositorio de datos:
- * Como grupo decidimos utilizar github como controlador de versiones ya que este es una herramienta la cual ya hemos manejado con anterioridad y es una opción muy completa para las necesidades de nuestro proyecto.
+ * Como grupo decidimos utilizar GitHub como controlador de versiones ya que este es una herramienta la cual ya hemos manejado con anterioridad y es una opción muy completa para las necesidades de nuestro proyecto.
 
 ### Frecuencia de confirmación de trabajo:
  * El grupo decidió que se hará una confirmación de trabajo cada que se complete una funcionalidad 
@@ -87,3 +111,9 @@ Equipo | Conectar API con gestión estructural de SmartHome|4h|5 de mayo|5 de ma
 Equipo | Conectar API con gestión de dispositvos|3h|6 de mayo| 6 de mayo
 Equipo | Conectar API con control de dispositivos|3h|6 de mayo|6 de mayo
 Equipo | Conectar API con diseño Web|3h|6 de mayo|6 de mayo
+
+### Nota 
+Cuando no referimos a que el proyecto este en rojo, verde o amarillo nos referimos a lo siguiente :
+Verde = Adelantado
+Amarillo = Al día
+Rojo = Retrasado.

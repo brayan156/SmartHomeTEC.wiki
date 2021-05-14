@@ -38,7 +38,7 @@ Al estar finalizada la rest API , se empiezan a pegar los servicios necesarios p
 
 ### Domingo 9 de mayo
 
-Se inicializa con la creación de servicios para la base de datos de SQL lite con la aplicación moví, esta llamada se realizo por medio de la aplicación de Discord 
+Se inicializa con la creación de servicios para la base de datos de SQL lite con la aplicación movíl, esta llamada se realizo por medio de la aplicación de Discord 
 
 ### Martes 11 de mayo
 

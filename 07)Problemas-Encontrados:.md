@@ -9,4 +9,6 @@ Bibliografía consultada: https://www.npmjs.com/package/ngx-cookie-service
 En el momento de enviar correos tuvimos pequeños problemas puesto que la librería utilizada para generar 2 pdf no permitía generar 2 PDF al mismo tiempo puesto que no guarda la información de ambos, lo que hicimos fue cambiar los parámetros del informe por data set puesto que así podría utilizar la información cuando lo necesitara
 
 Bibliografia: https://docs.microsoft.com/en-us/sql/reporting-services/troubleshooting/cause-and-resolution-of-reporting-services-errors?view=sql-server-ver15
+
+
  

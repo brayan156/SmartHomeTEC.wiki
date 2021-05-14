@@ -1,1 +1,1 @@
-a
+En algunos caso no carga las tabla dentro de SQL lite desconocemos el porque del error

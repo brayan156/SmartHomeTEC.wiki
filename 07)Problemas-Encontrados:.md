@@ -11,4 +11,8 @@ En el momento de enviar correos tuvimos pequeños problemas puesto que la librer
 Bibliografia: https://docs.microsoft.com/en-us/sql/reporting-services/troubleshooting/cause-and-resolution-of-reporting-services-errors?view=sql-server-ver15
 
 
+### Cargar el excel: 
+En un principió tuvimos problemas para cargar el Excel dentro de de la pagina web debido que lo hacia entre lista y estas eran mas complejas de modificar    por lo tanto decidimos crear unas funciones que leyeran el excel y fueran creando una lista de objetos que fueran mas sencillos de modificar para la aplicacion web
+
+
  
